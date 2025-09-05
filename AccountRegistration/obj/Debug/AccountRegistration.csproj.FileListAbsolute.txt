@@ -1,0 +1,12 @@
+C:\Users\Franzyow\Source\Repos\AccountRegistration\AccountRegistration\bin\Debug\AccountRegistration.exe.config
+C:\Users\Franzyow\Source\Repos\AccountRegistration\AccountRegistration\bin\Debug\AccountRegistration.exe
+C:\Users\Franzyow\Source\Repos\AccountRegistration\AccountRegistration\bin\Debug\AccountRegistration.pdb
+C:\Users\Franzyow\Source\Repos\AccountRegistration\AccountRegistration\obj\Debug\AccountRegistration.csproj.AssemblyReference.cache
+C:\Users\Franzyow\Source\Repos\AccountRegistration\AccountRegistration\obj\Debug\AccountRegistration.OrganizationProfile.resources
+C:\Users\Franzyow\Source\Repos\AccountRegistration\AccountRegistration\obj\Debug\AccountRegistration.Form2.resources
+C:\Users\Franzyow\Source\Repos\AccountRegistration\AccountRegistration\obj\Debug\AccountRegistration.Properties.Resources.resources
+C:\Users\Franzyow\Source\Repos\AccountRegistration\AccountRegistration\obj\Debug\AccountRegistration.csproj.GenerateResource.cache
+C:\Users\Franzyow\Source\Repos\AccountRegistration\AccountRegistration\obj\Debug\AccountRegistration.csproj.CoreCompileInputs.cache
+C:\Users\Franzyow\Source\Repos\AccountRegistration\AccountRegistration\obj\Debug\AccountRegistration.exe
+C:\Users\Franzyow\Source\Repos\AccountRegistration\AccountRegistration\obj\Debug\AccountRegistration.pdb
+C:\Users\Franzyow\Source\Repos\AccountRegistration\AccountRegistration\obj\Debug\AccountRegistration.exe.config
